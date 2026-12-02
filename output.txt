@@ -1,0 +1,2 @@
+{"case":"disconnect-after-setup","serverSawDisconnect":true,"setupSettled":true,"listenersBeforeDisconnect":2,"listenersAfterDisconnect":0}
+{"case":"disconnect-during-history","serverSawDisconnect":true,"setupSettled":false,"listenersBeforeDisconnect":2,"listenersAfterDisconnect":2}
